@@ -1,2 +1,78 @@
-# AI-Interview-Coach
-Developed an AI-driven interview preparation platform that generates role-specific interview questions, evaluates candidate responses, and delivers personalized feedback. Designed to enhance interview readiness through intelligent assessment and performance analytics.
+# 🎤 AI Interview Coach
+
+An intelligent interview preparation platform designed to help students and job seekers practice technical and HR interviews with AI-generated feedback.
+
+## 🚀 Features
+
+✅ Role-Based Interview Questions
+
+✅ Technical & HR Round Simulation
+
+✅ Answer Evaluation
+
+✅ Performance Scoring
+
+✅ Strength & Weakness Analysis
+
+✅ Personalized Feedback
+
+## 🛠️ Technologies Used
+
+- Python
+- Streamlit
+- OpenAI API
+- Pandas
+- NLP
+
+## 📂 Project Structure
+
+AI-Interview-Coach/
+│
+├── app.py
+├── interview_questions.py
+├── feedback_engine.py
+├── requirements.txt
+├── README.md
+└── screenshots/
+
+## ⚡ Installation
+
+```bash
+git clone https://github.com/yourusername/AI-Interview-Coach.git
+
+cd AI-Interview-Coach
+
+pip install -r requirements.txt
+
+streamlit run app.py
+```
+
+## 🎯 How It Works
+
+1. Select Job Role
+2. Generate Interview Questions
+3. Submit Answers
+4. AI Evaluates Responses
+5. Receive Feedback and Score
+
+## 📊 Supported Roles
+
+- Data Scientist
+- AI Engineer
+- Software Developer
+- Data Analyst
+- Machine Learning Engineer
+
+## 📈 Future Enhancements
+
+- Voice-Based Interviews
+- Resume-Based Questions
+- Video Interview Analysis
+- Emotion Detection
+
+## 👩‍💻 Author
+
+Thriveni Shankar
+AI & Data Science Student
+
+⭐ Star this repository if you found it useful!
