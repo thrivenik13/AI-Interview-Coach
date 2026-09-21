@@ -1,3 +1,7 @@
+## 🚀 Demo
+
+Try the application:
+[Live Demo](thrivenik13) 
 # 🎤 AI Interview Coach
 
 An intelligent interview preparation platform designed to help students and job seekers practice technical and HR interviews with AI-generated feedback.
@@ -69,7 +73,18 @@ streamlit run app.py
 - Resume-Based Questions
 - Video Interview Analysis
 - Emotion Detection
+## 📊 Example Output
 
+The system evaluates the candidate based on:
+
+- Technical accuracy
+- Communication
+- Relevance
+- Clarity
+- Overall performance
+
+The candidate receives a score and personalized feedback.https:
+//github.com/thrivenik13/AI-Interview-Coach.git
 ## 👩‍💻 Author
 
 Thriveni Shankar
